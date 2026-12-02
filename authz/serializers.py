@@ -12,7 +12,7 @@ class SignupSerializer(serializers.ModelSerializer):
     type = serializers.ChoiceField(choices=[x[0] for x in TYPE])
     class Meta:
         model = User
-        fields = ["id", "email", "first_name", "last_name", "password", "phone_number", "state_of_origin", "gender", "create_at", "type" "update_at"]
+        fields = ["id", "email", "first_name", "last_name", "password", "phone_number", "state_of_origin", "gender", "create_at", "type", "update_at"]
 
 
 
